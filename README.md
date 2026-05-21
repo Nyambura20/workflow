@@ -70,4 +70,8 @@ If you change models, run `makemigrations` then `migrate` as shown.
 - Add input validation and better error handling on both client and server.
 
 ---
+## My Information
+
+- **Name:** Sarah Nyambura Kiiru
+- **Email:** kiirusarah222@gmail.com
 
