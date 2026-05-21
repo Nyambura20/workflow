@@ -1,0 +1,4 @@
+Django>=4.2
+django-ninja>=0.22
+django-cors-headers>=3.13.0
+pydantic>=1.10

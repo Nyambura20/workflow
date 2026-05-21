@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+*.egg
+.venv/
+venv/
+backend/venv/
+*.sqlite3
+db.sqlite3
+
+# Django
+*.log
+local_settings.py
+media/
+staticfiles/
+
+# Node / frontend
+node_modules/
+frontend/node_modules/
+dist/
+build/
+.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment files
+.env
+.env.*
+
+# IDEs / editors
+.vscode/
+.idea/
+*.sublime-workspace
+
+# macOS
+.DS_Store
+
+# Coverage
+.coverage
+htmlcov/
+
+# pytest
+.pytest_cache/
+
+# Logs
+*.log
+
+# Misc
+*.pem
+*.key
+
+# Generated files
+*.tgz
+
+# Ignore compiled frontend assets if produced
+/frontend/dist/
+
+# Ignore system files
+Thumbs.db
